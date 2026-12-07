@@ -1,0 +1,10 @@
+{"message": "bhai paanch sau meter poly cotton blue ka rate?", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}}
+{"message": "sir do sau kg rayon maroon bhej do", "label": {"item": "rayon", "quantity": 200, "unit": "kg", "color": "maroon", "intent": "place_order"}}
+{"message": "denim teen sau meter black rate batao", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}}
+{"message": "georgette chalis pcs pink order kar do", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "place_order"}}
+{"message": "khadi ek sau roll white ka bhav kya hai", "label": {"item": "khadi", "quantity": 100, "unit": "roll", "color": "white", "intent": "price_check"}}
+{"message": "linen pachas meter beige bhej dena", "label": {"item": "linen", "quantity": 50, "unit": "m", "color": "beige", "intent": "place_order"}}
+{"message": "silk assi meter red ka rate bata do", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "price_check"}}
+{"message": "cotton pachees kg yellow order dena hai", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "place_order"}}
+{"message": "poly cotton aath sau meter grey ka bhav?", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "price_check"}}
+{"message": "rayon saath pcs green bhej do", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "place_order"}}

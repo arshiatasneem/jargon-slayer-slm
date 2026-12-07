@@ -1,0 +1,10 @@
+{"message": "bhai silk blue 300 mtr rate?", "label": {"item": "silk", "quantity": 300, "unit": "m", "color": "blue", "intent": "price_check"}}
+{"message": "rayon 200 kgs beige bhej do", "label": {"item": "rayon", "quantity": 200, "unit": "kg", "color": "beige", "intent": "place_order"}}
+{"message": "denim blk 300 mtr ka rate", "label": {"item": "denim", "quantity": 150, "unit": "m", "color": "black", "intent": "price_check"}}
+{"message": "georgette pnk 40 pc order krdo", "label": {"item": "georgette", "quantity": 90, "unit": "pcs", "color": "pink", "intent": "place_order"}}
+{"message": "khadi wht 5 rl rate kya h", "label": {"item": "khadi", "quantity": 5, "unit": "roll", "color": "white", "intent": "price_check"}}
+{"message": "poly cotton 175 mtrs beige bhej do", "label": {"item": "poly cotton", "quantity": 175, "unit": "m", "color": "beige", "intent": "place_order"}}
+{"message": "linen 180 mtr maroon rate bta", "label": {"item": "linen", "quantity": 180, "unit": "m", "color": "maroon", "intent": "price_check"}}
+{"message": "denim 30 kg yel order dena h", "label": {"item": "denim", "quantity": 30, "unit": "kg", "color": "yellow", "intent": "place_order"}}
+{"message": "rayon 20 rl grey ka rate", "label": {"item": "rayon", "quantity": 20, "unit": "roll", "color": "grey", "intent": "price_check"}}
+{"message": "nylon 300 pc green bhej do", "label": {"item": "nylon", "quantity": 300, "unit": "pcs", "color": "green", "intent": "place_order"}}

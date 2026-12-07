@@ -1,0 +1,180 @@
+{"id": "F01-01", "message": "bhai 500m poly cotton blue ka rate kya hai?", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-02", "message": "sir rayon 200 mtr maroon rate bata do", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-03", "message": "georgette 50 kg pink ka bhav kya chal raha h", "label": {"item": "georgette", "quantity": 50, "unit": "kg", "color": "pink", "intent": "price_check"}, "source": "hand"}
+{"id": "F01-04", "message": "denim 300m dark blue rate plz", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "dark blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-05", "message": "khadi 100 pcs white ka price batao boss", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-06", "message": "lnen 150 meter beige rat kya hoga?", "label": {"item": "linen", "quantity": 150, "unit": "m", "color": "beige", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-07", "message": "cotton 10 roll yellow ka rate bhejo bhai", "label": {"item": "cotton", "quantity": 10, "unit": "roll", "color": "yellow", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-08", "message": "silk 80m red ka kya rate lag raha hai aaj?", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-09", "message": "poly coton 1000 m black rate kya h sir", "label": {"item": "poly cotton", "quantity": 1000, "unit": "m", "color": "black", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F01-10", "message": "rayon 25 kg green ka bhav btao jldi", "label": {"item": "rayon", "quantity": 25, "unit": "kg", "color": "green", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-01", "message": "bhai georgette ka rate kya hai?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-02", "message": "khadi white ka bhav batao sir", "label": {"item": "khadi", "quantity": null, "unit": null, "color": "white", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-03", "message": "denim navy blue rate kya chal raha", "label": {"item": "denim", "quantity": null, "unit": null, "color": "navy blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-04", "message": "silk ka price btao", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-05", "message": "linen ka rate kitna h aaj", "label": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "hand"}
+{"id": "F02-06", "message": "poly cotton grey ka rate bhejo", "label": {"item": "poly cotton", "quantity": null, "unit": null, "color": "grey", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-07", "message": "rayon ka kya bhav hai boss", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-08", "message": "cotton orange rate plz", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "orange", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-09", "message": "georgette pink ka rat kya h bhai", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F02-10", "message": "khadi ka rate kya lag raha hai?", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-01", "message": "bhai 300m denim ka rate kya hai", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-02", "message": "poly cotton 500 mtr rate batao", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": null, "intent": "price_check"}, "source": "hand"}
+{"id": "F03-03", "message": "sir rayon 40 kg ka bhav kya hai", "label": {"item": "rayon", "quantity": 40, "unit": "kg", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-04", "message": "silk 60 pcs ka price btao", "label": {"item": "silk", "quantity": 60, "unit": "pcs", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-05", "message": "khadi 20 roll ka rate kya padega", "label": {"item": "khadi", "quantity": 20, "unit": "roll", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-06", "message": "linen 250m rat kya h boss", "label": {"item": "linen", "quantity": 250, "unit": "m", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-07", "message": "cotton 1200 meter ka rate bhejo", "label": {"item": "cotton", "quantity": 1200, "unit": "m", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-08", "message": "georgette 75 kg ka bhav kya chal raha", "label": {"item": "georgette", "quantity": 75, "unit": "kg", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-09", "message": "denim 15 roll rate plz bhai", "label": {"item": "denim", "quantity": 15, "unit": "roll", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F03-10", "message": "rayon 90 pcs ka price kya h sir", "label": {"item": "rayon", "quantity": 90, "unit": "pcs", "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F04-01", "message": "bhai 500m poly cotton blue bhej do", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-02", "message": "sir 200 kg rayon maroon ka order dena hai", "label": {"item": "rayon", "quantity": 200, "unit": "kg", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-03", "message": "denim 300m black confirm kar do", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-04", "message": "georgette 40 pcs pink chahiye kal tak", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-05", "message": "khadi 100 mtr white book kardo", "label": {"item": "khadi", "quantity": 100, "unit": "m", "color": "white", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-06", "message": "linen 50 roll beige ka order laga do bhai", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-07", "message": "silk 120m red bhej dena jldi", "label": {"item": "silk", "quantity": 120, "unit": "m", "color": "red", "intent": "place_order"}, "source": "hand"}
+{"id": "F04-08", "message": "cotton 25 kg yellow order krna h", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-09", "message": "poly coton 800 m grey dispatch kar do sir", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F04-10", "message": "rayon 60 pcs green ka order pakka", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-01", "message": "bhai 400m cotton bhej do", "label": {"item": "cotton", "quantity": 400, "unit": "m", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-02", "message": "sir 150 kg rayon ka order dena hai", "label": {"item": "rayon", "quantity": 150, "unit": "kg", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-03", "message": "denim 20 roll confirm kar do", "label": {"item": "denim", "quantity": 20, "unit": "roll", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-04", "message": "georgette 70 pcs chahiye parso tak", "label": {"item": "georgette", "quantity": 70, "unit": "pcs", "color": null, "intent": "place_order"}, "source": "hand"}
+{"id": "F05-05", "message": "khadi 250 mtr book kardo boss", "label": {"item": "khadi", "quantity": 250, "unit": "m", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-06", "message": "linen 90m ka order laga do bhai", "label": {"item": "linen", "quantity": 90, "unit": "m", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-07", "message": "silk 30 kg bhej dena jldi", "label": {"item": "silk", "quantity": 30, "unit": "kg", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-08", "message": "poly cotton 600 m order krna h", "label": {"item": "poly cotton", "quantity": 600, "unit": "m", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-09", "message": "rayon 45 roll dispatch kar do sir", "label": {"item": "rayon", "quantity": 45, "unit": "roll", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F05-10", "message": "cotton 100 pcs ka order pakka", "label": {"item": "cotton", "quantity": 100, "unit": "pcs", "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F07-01", "message": "bhai rayon maroon stock mein hai?", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "maroon", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-02", "message": "sir poly cotton blue available h kya", "label": {"item": "poly cotton", "quantity": null, "unit": null, "color": "blue", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-03", "message": "denim black ka stock hai abhi?", "label": {"item": "denim", "quantity": null, "unit": null, "color": "black", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-04", "message": "georgette pink mil jayega kya?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-05", "message": "khadi white maal hai boss?", "label": {"item": "khadi", "quantity": null, "unit": null, "color": "white", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-06", "message": "linen beige stock check kar do bhai", "label": {"item": "linen", "quantity": null, "unit": null, "color": "beige", "intent": "stock_check"}, "source": "hand"}
+{"id": "F07-07", "message": "silk red available hai ya nahi", "label": {"item": "silk", "quantity": null, "unit": null, "color": "red", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-08", "message": "cotton yellow ka stock bata do", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "yellow", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-09", "message": "rayon green stock mein h kya sir", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "green", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F07-10", "message": "denim navy blue abhi milega?", "label": {"item": "denim", "quantity": null, "unit": null, "color": "navy blue", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-01", "message": "bhai georgette ka stock hai?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-02", "message": "sir khadi available h kya", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-03", "message": "silk mil jayega abhi?", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-04", "message": "poly cotton maal hai boss?", "label": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-05", "message": "linen ka stock check kar do", "label": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-06", "message": "rayon available hai ya nahi bhai", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-07", "message": "denim stock mein h kya", "label": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-08", "message": "cotton ka stock bata do sir", "label": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "hand"}
+{"id": "F08-09", "message": "georgette abhi milega kya?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F08-10", "message": "khadi ka maal hai kya bhai", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F09-01", "message": "ply coton blu 500 mtr rat?", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F09-02", "message": "rayn 200 mtr maron bhej do", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}, "source": "hand"}
+{"id": "F09-03", "message": "georgt pnk stok h kya", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F09-04", "message": "denm 300m blck rat bta", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F09-05", "message": "khdi 100 pcs wht ordr krdo", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F09-06", "message": "lnen beig stck hai?", "label": {"item": "linen", "quantity": null, "unit": null, "color": "beige", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F09-07", "message": "cotn 10 rol yelow rat kya h", "label": {"item": "cotton", "quantity": 10, "unit": "roll", "color": "yellow", "intent": "price_check"}, "source": "hand"}
+{"id": "F09-08", "message": "slk 80m rd bhej dena", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F09-09", "message": "poly cotn grey 400 mtr ordr dena h", "label": {"item": "poly cotton", "quantity": 400, "unit": "m", "color": "grey", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F09-10", "message": "rayn 25 kg gren ka bhav?", "label": {"item": "rayon", "quantity": 25, "unit": "kg", "color": "green", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F10-01", "message": "भाई 500m poly cotton blue चाहिए, रेट क्या है?", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F10-02", "message": "सर rayon 200 mtr maroon भेज दो", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F10-03", "message": "georgette pink का स्टॉक है क्या?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}, "source": "hand"}
+{"id": "F10-04", "message": "denim 300m काला ऑर्डर करना है", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F10-05", "message": "खादी white 100 pcs का रेट बताओ", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F10-06", "message": "linen 50 roll beige कन्फर्म कर दो", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F10-07", "message": "silk का रेट क्या है भाई", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F10-08", "message": "cotton yellow 25 kg भेज देना", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "place_order"}, "source": "hand"}
+{"id": "F10-09", "message": "poly cotton ग्रे 800 m का भाव बताओ", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F10-10", "message": "rayon हरा स्टॉक में है?", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "green", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F11-01", "message": "bhai sahab 300m denim black ka rate bata dijiye", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F11-02", "message": "sir ji rayon maroon 200 mtr bhej dijiye please", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F11-03", "message": "boss georgette pink stock hai kya?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F11-04", "message": "bhaiya khadi 100 pcs white ka bhav kya hai", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "price_check"}, "source": "hand"}
+{"id": "F11-05", "message": "ji linen beige 50 roll ka order dena tha", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F11-06", "message": "yaar silk red 80m rate batana zara", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F11-07", "message": "sir cotton yellow available hai kya aapke paas", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "yellow", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F11-08", "message": "bhai poly cotton 500m grey bhej do na please", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "grey", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F11-09", "message": "bhaiya rayon green 25 kg ka rate kya chalega", "label": {"item": "rayon", "quantity": 25, "unit": "kg", "color": "green", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F11-10", "message": "boss denim navy blue ka maal hai?", "label": {"item": "denim", "quantity": null, "unit": null, "color": "navy blue", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F12-01", "message": "bhai kal dukaan pe customer aaya tha, bol raha tha winter ke liye kuch chahiye, to mujhe 400m poly cotton grey ka rate bata do jaldi", "label": {"item": "poly cotton", "quantity": 400, "unit": "m", "color": "grey", "intent": "price_check"}, "source": "hand"}
+{"id": "F12-02", "message": "namaste sir, bahut din se baat nahi hui, sab theek? waise mujhe 150 kg rayon maroon ka order dena hai, bhej dena kal tak", "label": {"item": "rayon", "quantity": 150, "unit": "kg", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F12-03", "message": "bhai shaadi season aa raha hai to bahut demand hai, bata do georgette pink stock mein hai ya nahi", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F12-04", "message": "sir pichli baar ka maal acha tha, ab khadi white 200m chahiye, rate kya padega?", "label": {"item": "khadi", "quantity": 200, "unit": "m", "color": "white", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F12-05", "message": "bhai ghar mein function hai aur parde banwane hain, linen beige 60 mtr ka order laga do please", "label": {"item": "linen", "quantity": 60, "unit": "m", "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F12-06", "message": "boss market mein silk ka rate upar neeche ho raha hai, aap bata do silk red 90m ka aaj ka bhav", "label": {"item": "silk", "quantity": 90, "unit": "m", "color": "red", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F12-07", "message": "sir hum naye dukaandar hain, pehle dekhna tha ki cotton yellow aapke paas available hai ya nahi", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "yellow", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F12-08", "message": "bhai bahut jaldi hai, customer wait kar raha hai, denim black 250 pcs bhej do abhi", "label": {"item": "denim", "quantity": 250, "unit": "pcs", "color": "black", "intent": "place_order"}, "source": "hand"}
+{"id": "F12-09", "message": "namaste bhai sahab, mausam badal raha hai, rayon green 30 roll ka rate bata dijiye", "label": {"item": "rayon", "quantity": 30, "unit": "roll", "color": "green", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F12-10", "message": "sir kal baat hui thi, ab final karte hain, poly cotton blue 700m order kar do", "label": {"item": "poly cotton", "quantity": 700, "unit": "m", "color": "blue", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F14-01", "message": "bhai 500m poly cotton blue ka rate bata do, pakka le lunga, bhej do", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "place_order"}, "source": "hand"}
+{"id": "F14-02", "message": "sir rayon 200 mtr maroon rate batao aur confirm kar do order", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F14-03", "message": "denim 300m black ka bhav bata do aur order laga do", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F14-04", "message": "georgette 40 pcs pink rate kya hai, pakka order hai bhej dena", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "place_order"}, "source": "hand"}
+{"id": "F14-05", "message": "khadi 100 kg white rate batao aur dispatch kar do", "label": {"item": "khadi", "quantity": 100, "unit": "kg", "color": "white", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F14-06", "message": "linen 50 roll beige rate bata do, order confirm hai", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F14-07", "message": "silk 80m red ka bhav kya hai, le lunga bhej do", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F14-08", "message": "cotton 25 kg yellow rate batao, final hai bhej do", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F14-09", "message": "poly cotton 800m grey rate bata do aur book kar do", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "place_order"}, "source": "hand"}
+{"id": "F14-10", "message": "rayon 60 pcs green ka rate kya hai, order pakka karo", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F15-01", "message": "bhai 500m poly cotton blue rate bata do, theek hua to lunga", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F15-02", "message": "sir rayon 200 mtr maroon ka bhav batao, soch ke batata hu", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "price_check"}, "source": "hand"}
+{"id": "F15-03", "message": "denim 300m black rate kya hai, pasand aaya to order karunga", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F15-04", "message": "georgette 40 pcs pink ka rate bhejo, dekh ke decide karunga", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F15-05", "message": "khadi 100 kg white rate batao, agar sasta hua to le lunga", "label": {"item": "khadi", "quantity": 100, "unit": "kg", "color": "white", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F15-06", "message": "linen 50 roll beige ka bhav kya hai, baad mein confirm karunga", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "price_check"}, "source": "hand"}
+{"id": "F15-07", "message": "silk 80m red rate bata do, abhi sirf puch raha hu", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F15-08", "message": "cotton 25 kg yellow ka rate batao, budget mein hua to lunga", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F15-09", "message": "poly cotton 800m grey rate kya hai, order baad mein dunga", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F15-10", "message": "rayon 60 pcs green ka bhav batao, pehle compare karna hai", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "price_check"}, "source": "hand"}
+{"id": "F16-01", "message": "bhai paanch sau meter poly cotton blue ka rate?", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}, "source": "hand"}
+{"id": "F16-02", "message": "sir do sau kg rayon maroon bhej do", "label": {"item": "rayon", "quantity": 200, "unit": "kg", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F16-03", "message": "denim teen sau meter black rate batao", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F16-04", "message": "georgette chalis pcs pink order kar do", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F16-05", "message": "khadi ek sau roll white ka bhav kya hai", "label": {"item": "khadi", "quantity": 100, "unit": "roll", "color": "white", "intent": "price_check"}, "source": "hand"}
+{"id": "F16-06", "message": "linen pachas meter beige bhej dena", "label": {"item": "linen", "quantity": 50, "unit": "m", "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F16-07", "message": "silk assi meter red ka rate bata do", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F16-08", "message": "cotton pachees kg yellow order dena hai", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "place_order"}, "source": "hand"}
+{"id": "F16-09", "message": "poly cotton aath sau meter grey ka bhav?", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F16-10", "message": "rayon saath pcs green bhej do", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F17-01", "message": "bhai 500m poly cotton blue rate bata do, kal tak chahiye", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F17-02", "message": "sir 200 kg rayon maroon bhej do, parso tak pahuchna chahiye", "label": {"item": "rayon", "quantity": 200, "unit": "kg", "color": "maroon", "intent": "place_order"}, "source": "hand"}
+{"id": "F17-03", "message": "denim 300m black ka rate, jaldi se aaj hi batao", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F17-04", "message": "georgette pink 40 pcs order karo, shaam tak dispatch", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F17-05", "message": "khadi white stock hai? kal subah tak confirm karna", "label": {"item": "khadi", "quantity": null, "unit": null, "color": "white", "intent": "stock_check"}, "source": "hand"}
+{"id": "F17-06", "message": "linen 50 roll beige rate bata do, is hafte ke andar chahiye", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F17-07", "message": "silk 80m red bhej do, Friday tak", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F17-08", "message": "cotton yellow 25 kg ka bhav batao, urgent hai", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F17-09", "message": "poly cotton 800m grey order kar do, 15 tarikh tak chahiye", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "place_order"}, "source": "hand"}
+{"id": "F17-10", "message": "rayon green stock hai kya, kal tak batana", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "green", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F18-01", "message": "rayon rate?", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F18-02", "message": "denim chahiye", "label": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "place_order"}, "source": "hand"}
+{"id": "F18-03", "message": "khadi hai?", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F18-04", "message": "silk ka bhav", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F18-05", "message": "linen bhej do", "label": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "place_order"}, "source": "synthetic"}
+{"id": "F18-06", "message": "cotton stock?", "label": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F18-07", "message": "georgette rate batao", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F18-08", "message": "poly cotton order krna h", "label": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "place_order"}, "source": "hand"}
+{"id": "F18-09", "message": "rayon hai kya", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F18-10", "message": "denim ka rate kya h bhai", "label": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "price_check"}, "source": "synthetic"}
+{"id": "F19-01", "message": "blue poly cotton 200m rate?", "label": {"item": "poly cotton", "quantity": 200, "unit": "m", "color": "blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F19-02", "message": "maroon rayon 150 kg bhej do", "label": {"item": "rayon", "quantity": 150, "unit": "kg", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F19-03", "message": "black denim 300m ka bhav batao", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}, "source": "hand"}
+{"id": "F19-04", "message": "pink georgette stock hai kya", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F19-05", "message": "white khadi 100 pcs order krna h", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F19-06", "message": "beige linen 50 roll rate bata do", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F19-07", "message": "red silk 80m bhej dena", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F19-08", "message": "yellow cotton ka rate kya h", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "yellow", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F19-09", "message": "grey poly cotton 500m rate bhejo", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "grey", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F19-10", "message": "green rayon 60 pcs order kar do", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F20-01", "message": "bhai 10 roll poly cotton blue ka rate", "label": {"item": "poly cotton", "quantity": 10, "unit": "roll", "color": "blue", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F20-02", "message": "rayon 50 kg maroon bhej do", "label": {"item": "rayon", "quantity": 50, "unit": "kg", "color": "maroon", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F20-03", "message": "denim 200 pcs black ka bhav batao", "label": {"item": "denim", "quantity": 200, "unit": "pcs", "color": "black", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F20-04", "message": "georgette 30 kg pink order kar do", "label": {"item": "georgette", "quantity": 30, "unit": "kg", "color": "pink", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F20-05", "message": "khadi 15 roll white rate bata do", "label": {"item": "khadi", "quantity": 15, "unit": "roll", "color": "white", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F20-06", "message": "linen 80 pcs beige bhej dena", "label": {"item": "linen", "quantity": 80, "unit": "pcs", "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F20-07", "message": "silk 5 kg red ka rate kya h", "label": {"item": "silk", "quantity": 5, "unit": "kg", "color": "red", "intent": "price_check"}, "source": "hand"}
+{"id": "F20-08", "message": "cotton 40 roll yellow order krna h", "label": {"item": "cotton", "quantity": 40, "unit": "roll", "color": "yellow", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F20-09", "message": "poly cotton 100 kg grey ka bhav", "label": {"item": "poly cotton", "quantity": 100, "unit": "kg", "color": "grey", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F20-10", "message": "rayon 25 pcs green bhej do", "label": {"item": "rayon", "quantity": 25, "unit": "pcs", "color": "green", "intent": "place_order"}, "source": "synthetic"}

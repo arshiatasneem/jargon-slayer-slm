@@ -1,0 +1,10 @@
+{"message": "bhai 500m poly cotton blue rate bata do, theek hua to lunga", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}}
+{"message": "sir rayon 200 mtr maroon ka bhav batao, soch ke batata hu", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "price_check"}}
+{"message": "denim 300m black rate kya hai, pasand aaya to order karunga", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}}
+{"message": "georgette 40 pcs pink ka rate bhejo, dekh ke decide karunga", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "price_check"}}
+{"message": "khadi 100 kg white rate batao, agar sasta hua to le lunga", "label": {"item": "khadi", "quantity": 100, "unit": "kg", "color": "white", "intent": "price_check"}}
+{"message": "linen 50 roll beige ka bhav kya hai, baad mein confirm karunga", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "price_check"}}
+{"message": "silk 80m red rate bata do, abhi sirf puch raha hu", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "price_check"}}
+{"message": "cotton 25 kg yellow ka rate batao, budget mein hua to lunga", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "price_check"}}
+{"message": "poly cotton 800m grey rate kya hai, order baad mein dunga", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "price_check"}}
+{"message": "rayon 60 pcs green ka bhav batao, pehle compare karna hai", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "price_check"}}

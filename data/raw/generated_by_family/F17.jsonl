@@ -1,0 +1,10 @@
+{"message": "bhai 500m poly cotton blue rate bata do, kal tak chahiye", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}}
+{"message": "sir 200 kg rayon maroon bhej do, parso tak pahuchna chahiye", "label": {"item": "rayon", "quantity": 200, "unit": "kg", "color": "maroon", "intent": "place_order"}}
+{"message": "denim 300m black ka rate, jaldi se aaj hi batao", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}}
+{"message": "georgette pink 40 pcs order karo, shaam tak dispatch", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "place_order"}}
+{"message": "khadi white stock hai? kal subah tak confirm karna", "label": {"item": "khadi", "quantity": null, "unit": null, "color": "white", "intent": "stock_check"}}
+{"message": "linen 50 roll beige rate bata do, is hafte ke andar chahiye", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "price_check"}}
+{"message": "silk 80m red bhej do, Friday tak", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "place_order"}}
+{"message": "cotton yellow 25 kg ka bhav batao, urgent hai", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "price_check"}}
+{"message": "poly cotton 800m grey order kar do, 15 tarikh tak chahiye", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "place_order"}}
+{"message": "rayon green stock hai kya, kal tak batana", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "green", "intent": "stock_check"}}

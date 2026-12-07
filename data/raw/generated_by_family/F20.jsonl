@@ -1,0 +1,10 @@
+{"message": "bhai 10 roll poly cotton blue ka rate", "label": {"item": "poly cotton", "quantity": 10, "unit": "roll", "color": "blue", "intent": "price_check"}}
+{"message": "rayon 50 kg maroon bhej do", "label": {"item": "rayon", "quantity": 50, "unit": "kg", "color": "maroon", "intent": "place_order"}}
+{"message": "denim 200 pcs black ka bhav batao", "label": {"item": "denim", "quantity": 200, "unit": "pcs", "color": "black", "intent": "price_check"}}
+{"message": "georgette 30 kg pink order kar do", "label": {"item": "georgette", "quantity": 30, "unit": "kg", "color": "pink", "intent": "place_order"}}
+{"message": "khadi 15 roll white rate bata do", "label": {"item": "khadi", "quantity": 15, "unit": "roll", "color": "white", "intent": "price_check"}}
+{"message": "linen 80 pcs beige bhej dena", "label": {"item": "linen", "quantity": 80, "unit": "pcs", "color": "beige", "intent": "place_order"}}
+{"message": "silk 5 kg red ka rate kya h", "label": {"item": "silk", "quantity": 5, "unit": "kg", "color": "red", "intent": "price_check"}}
+{"message": "cotton 40 roll yellow order krna h", "label": {"item": "cotton", "quantity": 40, "unit": "roll", "color": "yellow", "intent": "place_order"}}
+{"message": "poly cotton 100 kg grey ka bhav", "label": {"item": "poly cotton", "quantity": 100, "unit": "kg", "color": "grey", "intent": "price_check"}}
+{"message": "rayon 25 pcs green bhej do", "label": {"item": "rayon", "quantity": 25, "unit": "pcs", "color": "green", "intent": "place_order"}}

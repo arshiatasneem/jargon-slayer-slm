@@ -1,0 +1,10 @@
+{"message": "rayon rate?", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "denim chahiye", "label": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "place_order"}}
+{"message": "khadi hai?", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "silk ka bhav", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "linen bhej do", "label": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "place_order"}}
+{"message": "cotton stock?", "label": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "georgette rate batao", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "poly cotton order krna h", "label": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "place_order"}}
+{"message": "rayon hai kya", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "denim ka rate kya h bhai", "label": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}

@@ -1,0 +1,10 @@
+{"message": "भाई 500m poly cotton blue चाहिए, रेट क्या है?", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}}
+{"message": "सर rayon 200 mtr maroon भेज दो", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}}
+{"message": "georgette pink का स्टॉक है क्या?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}}
+{"message": "denim 300m काला ऑर्डर करना है", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "place_order"}}
+{"message": "खादी white 100 pcs का रेट बताओ", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "price_check"}}
+{"message": "linen 50 roll beige कन्फर्म कर दो", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "place_order"}}
+{"message": "silk का रेट क्या है भाई", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "cotton yellow 25 kg भेज देना", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "place_order"}}
+{"message": "poly cotton ग्रे 800 m का भाव बताओ", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "price_check"}}
+{"message": "rayon हरा स्टॉक में है?", "label": {"item": "rayon", "quantity": null, "unit": null, "color": "green", "intent": "stock_check"}}

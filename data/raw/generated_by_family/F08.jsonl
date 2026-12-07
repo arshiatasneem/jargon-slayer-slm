@@ -1,0 +1,10 @@
+{"message": "bhai georgette ka stock hai?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "sir khadi available h kya", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "silk mil jayega abhi?", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "poly cotton maal hai boss?", "label": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "linen ka stock check kar do", "label": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "rayon available hai ya nahi bhai", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "denim stock mein h kya", "label": {"item": "denim", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "cotton ka stock bata do sir", "label": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "georgette abhi milega kya?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}
+{"message": "khadi ka maal hai kya bhai", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "stock_check"}}

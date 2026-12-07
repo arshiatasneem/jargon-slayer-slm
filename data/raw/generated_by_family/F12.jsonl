@@ -1,0 +1,10 @@
+{"message": "bhai kal dukaan pe customer aaya tha, bol raha tha winter ke liye kuch chahiye, to mujhe 400m poly cotton grey ka rate bata do jaldi", "label": {"item": "poly cotton", "quantity": 400, "unit": "m", "color": "grey", "intent": "price_check"}}
+{"message": "namaste sir, bahut din se baat nahi hui, sab theek? waise mujhe 150 kg rayon maroon ka order dena hai, bhej dena kal tak", "label": {"item": "rayon", "quantity": 150, "unit": "kg", "color": "maroon", "intent": "place_order"}}
+{"message": "bhai shaadi season aa raha hai to bahut demand hai, bata do georgette pink stock mein hai ya nahi", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}}
+{"message": "sir pichli baar ka maal acha tha, ab khadi white 200m chahiye, rate kya padega?", "label": {"item": "khadi", "quantity": 200, "unit": "m", "color": "white", "intent": "price_check"}}
+{"message": "bhai ghar mein function hai aur parde banwane hain, linen beige 60 mtr ka order laga do please", "label": {"item": "linen", "quantity": 60, "unit": "m", "color": "beige", "intent": "place_order"}}
+{"message": "boss market mein silk ka rate upar neeche ho raha hai, aap bata do silk red 90m ka aaj ka bhav", "label": {"item": "silk", "quantity": 90, "unit": "m", "color": "red", "intent": "price_check"}}
+{"message": "sir hum naye dukaandar hain, pehle dekhna tha ki cotton yellow aapke paas available hai ya nahi", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "yellow", "intent": "stock_check"}}
+{"message": "bhai bahut jaldi hai, customer wait kar raha hai, denim black 250 pcs bhej do abhi", "label": {"item": "denim", "quantity": 250, "unit": "pcs", "color": "black", "intent": "place_order"}}
+{"message": "namaste bhai sahab, mausam badal raha hai, rayon green 30 roll ka rate bata dijiye", "label": {"item": "rayon", "quantity": 30, "unit": "roll", "color": "green", "intent": "price_check"}}
+{"message": "sir kal baat hui thi, ab final karte hain, poly cotton blue 700m order kar do", "label": {"item": "poly cotton", "quantity": 700, "unit": "m", "color": "blue", "intent": "place_order"}}

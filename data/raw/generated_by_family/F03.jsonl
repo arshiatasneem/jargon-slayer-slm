@@ -1,0 +1,10 @@
+{"message": "bhai 300m denim ka rate kya hai", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": null, "intent": "price_check"}}
+{"message": "poly cotton 500 mtr rate batao", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": null, "intent": "price_check"}}
+{"message": "sir rayon 40 kg ka bhav kya hai", "label": {"item": "rayon", "quantity": 40, "unit": "kg", "color": null, "intent": "price_check"}}
+{"message": "silk 60 pcs ka price btao", "label": {"item": "silk", "quantity": 60, "unit": "pcs", "color": null, "intent": "price_check"}}
+{"message": "khadi 20 roll ka rate kya padega", "label": {"item": "khadi", "quantity": 20, "unit": "roll", "color": null, "intent": "price_check"}}
+{"message": "linen 250m rat kya h boss", "label": {"item": "linen", "quantity": 250, "unit": "m", "color": null, "intent": "price_check"}}
+{"message": "cotton 1200 meter ka rate bhejo", "label": {"item": "cotton", "quantity": 1200, "unit": "m", "color": null, "intent": "price_check"}}
+{"message": "georgette 75 kg ka bhav kya chal raha", "label": {"item": "georgette", "quantity": 75, "unit": "kg", "color": null, "intent": "price_check"}}
+{"message": "denim 15 roll rate plz bhai", "label": {"item": "denim", "quantity": 15, "unit": "roll", "color": null, "intent": "price_check"}}
+{"message": "rayon 90 pcs ka price kya h sir", "label": {"item": "rayon", "quantity": 90, "unit": "pcs", "color": null, "intent": "price_check"}}

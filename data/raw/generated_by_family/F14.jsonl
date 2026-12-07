@@ -1,0 +1,10 @@
+{"message": "bhai 500m poly cotton blue ka rate bata do, pakka le lunga, bhej do", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "place_order"}}
+{"message": "sir rayon 200 mtr maroon rate batao aur confirm kar do order", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}}
+{"message": "denim 300m black ka bhav bata do aur order laga do", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "place_order"}}
+{"message": "georgette 40 pcs pink rate kya hai, pakka order hai bhej dena", "label": {"item": "georgette", "quantity": 40, "unit": "pcs", "color": "pink", "intent": "place_order"}}
+{"message": "khadi 100 kg white rate batao aur dispatch kar do", "label": {"item": "khadi", "quantity": 100, "unit": "kg", "color": "white", "intent": "place_order"}}
+{"message": "linen 50 roll beige rate bata do, order confirm hai", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "place_order"}}
+{"message": "silk 80m red ka bhav kya hai, le lunga bhej do", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "place_order"}}
+{"message": "cotton 25 kg yellow rate batao, final hai bhej do", "label": {"item": "cotton", "quantity": 25, "unit": "kg", "color": "yellow", "intent": "place_order"}}
+{"message": "poly cotton 800m grey rate bata do aur book kar do", "label": {"item": "poly cotton", "quantity": 800, "unit": "m", "color": "grey", "intent": "place_order"}}
+{"message": "rayon 60 pcs green ka rate kya hai, order pakka karo", "label": {"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "place_order"}}

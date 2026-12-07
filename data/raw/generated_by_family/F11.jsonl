@@ -1,0 +1,10 @@
+{"message": "bhai sahab 300m denim black ka rate bata dijiye", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}}
+{"message": "sir ji rayon maroon 200 mtr bhej dijiye please", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}}
+{"message": "boss georgette pink stock hai kya?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}}
+{"message": "bhaiya khadi 100 pcs white ka bhav kya hai", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "price_check"}}
+{"message": "ji linen beige 50 roll ka order dena tha", "label": {"item": "linen", "quantity": 50, "unit": "roll", "color": "beige", "intent": "place_order"}}
+{"message": "yaar silk red 80m rate batana zara", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "price_check"}}
+{"message": "sir cotton yellow available hai kya aapke paas", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "yellow", "intent": "stock_check"}}
+{"message": "bhai poly cotton 500m grey bhej do na please", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "grey", "intent": "place_order"}}
+{"message": "bhaiya rayon green 25 kg ka rate kya chalega", "label": {"item": "rayon", "quantity": 25, "unit": "kg", "color": "green", "intent": "price_check"}}
+{"message": "boss denim navy blue ka maal hai?", "label": {"item": "denim", "quantity": null, "unit": null, "color": "navy blue", "intent": "stock_check"}}

@@ -1,0 +1,20 @@
+{"id": "F06-01", "message": "bhai 375 cotton blue bhej do", "label": {"item": "cotton", "quantity": 375, "unit": null, "color": "blue", "intent": "place_order"}, "split": "test"}
+{"id": "F06-02", "message": "sir 400 rayon magenta ka order dena hai", "label": {"item": "rayon", "quantity": 400, "unit": null, "color": "magenta", "intent": "place_order"}, "split": "test"}
+{"id": "F06-03", "message": "denim 350 black confirm kar do", "label": {"item": "denim", "quantity": 350, "unit": null, "color": "black", "intent": "place_order"}, "split": "test"}
+{"id": "F06-04", "message": "linen 17 maroon chahiye kal tak", "label": {"item": "linen", "quantity": 17, "unit": null, "color": "pink", "intent": "place_order"}, "split": "test"}
+{"id": "F06-05", "message": "khadi 120 white book kardo boss", "label": {"item": "khadi", "quantity": 120, "unit": null, "color": "white", "intent": "place_order"}, "split": "test"}
+{"id": "F06-06", "message": "poly cotton 60 beige ka order laga do bhai", "label": {"item": "poly cotton", "quantity": 60, "unit": null, "color": "beige", "intent": "place_order"}, "split": "test"}
+{"id": "F06-07", "message": "georgette 150 red bhej dena jldi", "label": {"item": "georgette", "quantity": 150, "unit": null, "color": "red", "intent": "place_order"}, "split": "test"}
+{"id": "F06-08", "message": "silk 55 green order krna h sir", "label": {"item": "silk", "quantity": 55, "unit": null, "color": "green", "intent": "place_order"}, "split": "test"}
+{"id": "F06-09", "message": "cotton 800 grey dispatch kar do", "label": {"item": "cotton", "quantity": 800, "unit": null, "color": "grey", "intent": "place_order"}, "split": "test"}
+{"id": "F06-10", "message": "rayon 60 green ka order pakka bhai", "label": {"item": "rayon", "quantity": 60, "unit": null, "color": "green", "intent": "place_order"}, "split": "test"}
+{"id": "F13-01", "message": "bhai silk blue 300 mtr rate?", "label": {"item": "silk", "quantity": 300, "unit": "mtr", "color": "blue", "intent": "price_check"}, "split": "test"}
+{"id": "F13-02", "message": "rayon 200 kgs beige bhej do", "label": {"item": "rayon", "quantity": 200, "unit": "kgs", "color": "beige", "intent": "place_order"}, "split": "test"}
+{"id": "F13-03", "message": "denim blk 300 mtr ka rate", "label": {"item": "denim", "quantity": 300, "unit": "mtr", "color": "black", "intent": "price_check"}, "split": "test"}
+{"id": "F13-04", "message": "georgette pnk 40 pc order krdo", "label": {"item": "georgette", "quantity": 40, "unit": "pc", "color": "pink", "intent": "place_order"}, "split": "test"}
+{"id": "F13-05", "message": "khadi wht 5 rl rate kya h", "label": {"item": "khadi", "quantity": 5, "unit": "rl", "color": "white", "intent": "price_check"}, "split": "test"}
+{"id": "F13-06", "message": "poly cotton 175 mtrs beige bhej do", "label": {"item": "poly cotton", "quantity": 175, "unit": "mtrs", "color": "beige", "intent": "place_order"}, "split": "test"}
+{"id": "F13-07", "message": "linen 180 mtr maroon rate bta", "label": {"item": "linen", "quantity": 180, "unit": "mtr", "color": "maroon", "intent": "price_check"}, "split": "test"}
+{"id": "F13-08", "message": "denim 30 kg yel order dena h", "label": {"item": "denim", "quantity": 30, "unit": "kg", "color": "yellow", "intent": "place_order"}, "split": "test"}
+{"id": "F13-09", "message": "rayon 20 rl grey ka rate", "label": {"item": "rayon", "quantity": 20, "unit": "rl", "color": "grey", "intent": "price_check"}, "split": "test"}
+{"id": "F13-10", "message": "nylon 300 pc green bhej do", "label": {"item": "nylon", "quantity": 300, "unit": "pc", "color": "green", "intent": "place_order"}, "split": "test"}

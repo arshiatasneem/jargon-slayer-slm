@@ -1,0 +1,10 @@
+{"message": "bhai georgette ka rate kya hai?", "label": {"item": "georgette", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "khadi white ka bhav batao sir", "label": {"item": "khadi", "quantity": null, "unit": null, "color": "white", "intent": "price_check"}}
+{"message": "denim navy blue rate kya chal raha", "label": {"item": "denim", "quantity": null, "unit": null, "color": "navy blue", "intent": "price_check"}}
+{"message": "silk ka price btao", "label": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "linen ka rate kitna h aaj", "label": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "poly cotton grey ka rate bhejo", "label": {"item": "poly cotton", "quantity": null, "unit": null, "color": "grey", "intent": "price_check"}}
+{"message": "rayon ka kya bhav hai boss", "label": {"item": "rayon", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "cotton orange rate plz", "label": {"item": "cotton", "quantity": null, "unit": null, "color": "orange", "intent": "price_check"}}
+{"message": "georgette pink ka rat kya h bhai", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "price_check"}}
+{"message": "khadi ka rate kya lag raha hai?", "label": {"item": "khadi", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}

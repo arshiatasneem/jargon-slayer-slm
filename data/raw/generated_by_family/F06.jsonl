@@ -1,0 +1,10 @@
+{"message": "bhai 375 cotton blue bhej do", "label": {"item": "cotton", "quantity": 375, "unit": null, "color": "blue", "intent": "place_order"}}
+{"message": "sir 400 rayon magenta ka order dena hai", "label": {"item": "rayon", "quantity": 400, "unit": null, "color": "magenta", "intent": "place_order"}}
+{"message": "denim 350 black confirm kar do", "label": {"item": "denim", "quantity": 350, "unit": null, "color": "black", "intent": "place_order"}}
+{"message": "linen 17 maroon chahiye kal tak", "label": {"item": "linen", "quantity": 17, "unit": null, "color": "pink", "intent": "place_order"}}
+{"message": "khadi 120 white book kardo boss", "label": {"item": "khadi", "quantity": 120, "unit": null, "color": "white", "intent": "place_order"}}
+{"message": "poly cotton 60 beige ka order laga do bhai", "label": {"item": "poly cotton", "quantity": 60, "unit": null, "color": "beige", "intent": "place_order"}}
+{"message": "georgette 150 red bhej dena jldi", "label": {"item": "georgette", "quantity": 150, "unit": null, "color": "red", "intent": "place_order"}}
+{"message": "silk 55 green order krna h sir", "label": {"item": "silk", "quantity": 55, "unit": null, "color": "green", "intent": "place_order"}}
+{"message": "cotton 800 grey dispatch kar do", "label": {"item": "cotton", "quantity": 800, "unit": null, "color": "grey", "intent": "place_order"}}
+{"message": "rayon 60 green ka order pakka bhai", "label": {"item": "rayon", "quantity": 60, "unit": null, "color": "green", "intent": "place_order"}}

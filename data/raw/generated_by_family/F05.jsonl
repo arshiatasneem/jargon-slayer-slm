@@ -1,0 +1,10 @@
+{"message": "bhai 400m cotton bhej do", "label": {"item": "cotton", "quantity": 400, "unit": "m", "color": null, "intent": "place_order"}}
+{"message": "sir 150 kg rayon ka order dena hai", "label": {"item": "rayon", "quantity": 150, "unit": "kg", "color": null, "intent": "place_order"}}
+{"message": "denim 20 roll confirm kar do", "label": {"item": "denim", "quantity": 20, "unit": "roll", "color": null, "intent": "place_order"}}
+{"message": "georgette 70 pcs chahiye parso tak", "label": {"item": "georgette", "quantity": 70, "unit": "pcs", "color": null, "intent": "place_order"}}
+{"message": "khadi 250 mtr book kardo boss", "label": {"item": "khadi", "quantity": 250, "unit": "m", "color": null, "intent": "place_order"}}
+{"message": "linen 90m ka order laga do bhai", "label": {"item": "linen", "quantity": 90, "unit": "m", "color": null, "intent": "place_order"}}
+{"message": "silk 30 kg bhej dena jldi", "label": {"item": "silk", "quantity": 30, "unit": "kg", "color": null, "intent": "place_order"}}
+{"message": "poly cotton 600 m order krna h", "label": {"item": "poly cotton", "quantity": 600, "unit": "m", "color": null, "intent": "place_order"}}
+{"message": "rayon 45 roll dispatch kar do sir", "label": {"item": "rayon", "quantity": 45, "unit": "roll", "color": null, "intent": "place_order"}}
+{"message": "cotton 100 pcs ka order pakka", "label": {"item": "cotton", "quantity": 100, "unit": "pcs", "color": null, "intent": "place_order"}}

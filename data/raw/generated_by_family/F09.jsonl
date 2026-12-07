@@ -1,0 +1,10 @@
+{"message": "ply coton blu 500 mtr rat?", "label": {"item": "poly cotton", "quantity": 500, "unit": "m", "color": "blue", "intent": "price_check"}}
+{"message": "rayn 200 mtr maron bhej do", "label": {"item": "rayon", "quantity": 200, "unit": "m", "color": "maroon", "intent": "place_order"}}
+{"message": "georgt pnk stok h kya", "label": {"item": "georgette", "quantity": null, "unit": null, "color": "pink", "intent": "stock_check"}}
+{"message": "denm 300m blck rat bta", "label": {"item": "denim", "quantity": 300, "unit": "m", "color": "black", "intent": "price_check"}}
+{"message": "khdi 100 pcs wht ordr krdo", "label": {"item": "khadi", "quantity": 100, "unit": "pcs", "color": "white", "intent": "place_order"}}
+{"message": "lnen beig stck hai?", "label": {"item": "linen", "quantity": null, "unit": null, "color": "beige", "intent": "stock_check"}}
+{"message": "cotn 10 rol yelow rat kya h", "label": {"item": "cotton", "quantity": 10, "unit": "roll", "color": "yellow", "intent": "price_check"}}
+{"message": "slk 80m rd bhej dena", "label": {"item": "silk", "quantity": 80, "unit": "m", "color": "red", "intent": "place_order"}}
+{"message": "poly cotn grey 400 mtr ordr dena h", "label": {"item": "poly cotton", "quantity": 400, "unit": "m", "color": "grey", "intent": "place_order"}}
+{"message": "rayn 25 kg gren ka bhav?", "label": {"item": "rayon", "quantity": 25, "unit": "kg", "color": "green", "intent": "price_check"}}
