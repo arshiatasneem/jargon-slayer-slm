@@ -10,8 +10,8 @@
 {"id": "F06-10", "message": "rayon 60 green ka order pakka bhai", "raw_output": "{\n  \"item\": null,\n  \"quantity\": \"60\",\n  \"unit\": \"pcs\",\n  \"color\": \"green\",\n  \"intent\": \"place_order\"\n}"}
 {"id": "F13-01", "message": "bhai silk blue 300 mtr rate?", "raw_output": "{\n  \"item\": \"silk\",\n  \"quantity\": 300,\n  \"unit\": \"m\",\n  \"color\": \"blue\",\n  \"intent\": \"price_check\"\n}"}
 {"id": "F13-02", "message": "rayon 200 kgs beige bhej do", "raw_output": "{\n  \"item\": null,\n  \"quantity\": 200,\n  \"unit\": \"kg\",\n  \"color\": \"beige\",\n  \"intent\": \"place_order\"\n}"}
-{"id": "F13-03", "message": "denim blk 300 mtr ka rate", "raw_output": "{\n  \"item\": null,\n  \"quantity\": \"300\",\n  \"unit\": \"m\",\n  \"color\": null,\n  \"intent\": \"price_check\"\n}"}
-{"id": "F13-04", "message": "georgette pnk 40 pc order krdo", "raw_output": "{\n  \"item\": \"georgette\",\n  \"quantity\": 40,\n  \"unit\": \"pcs\",\n  \"color\": \"pink\",\n  \"intent\": \"place_order\"\n}"}
+{"id": "F13-03", "message": "denim blk 150 mtr ka rate", "raw_output": "{\n  \"item\": null,\n  \"quantity\": \"150\",\n  \"unit\": \"m\",\n  \"color\": null,\n  \"intent\": \"price_check\"\n}"}
+{"id": "F13-04", "message": "georgette pnk 90 pc order krdo", "raw_output": "{\n  \"item\": \"georgette\",\n  \"quantity\": 90,\n  \"unit\": \"pcs\",\n  \"color\": \"pink\",\n  \"intent\": \"place_order\"\n}"}
 {"id": "F13-05", "message": "khadi wht 5 rl rate kya h", "raw_output": "{\n  \"item\": null,\n  \"quantity\": \"5\",\n  \"unit\": \"rl\",\n  \"color\": null,\n  \"intent\": \"price_check\"\n}"}
 {"id": "F13-06", "message": "poly cotton 175 mtrs beige bhej do", "raw_output": "{\n  \"item\": null,\n  \"quantity\": \"175\",\n  \"unit\": \"m\",\n  \"color\": \"beige\",\n  \"intent\": \"place_order\"\n}"}
 {"id": "F13-07", "message": "linen 180 mtr maroon rate bta", "raw_output": "{\n  \"item\": null,\n  \"quantity\": \"180\",\n  \"unit\": \"m\",\n  \"color\": \"maroon\",\n  \"intent\": \"price_check\"\n}"}
