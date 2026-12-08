@@ -178,3 +178,13 @@
 {"id": "F20-08", "message": "cotton 40 roll yellow order krna h", "label": {"item": "cotton", "quantity": 40, "unit": "roll", "color": "yellow", "intent": "place_order"}, "source": "synthetic"}
 {"id": "F20-09", "message": "poly cotton 100 kg grey ka bhav", "label": {"item": "poly cotton", "quantity": 100, "unit": "kg", "color": "grey", "intent": "price_check"}, "source": "synthetic"}
 {"id": "F20-10", "message": "rayon 25 pcs green bhej do", "label": {"item": "rayon", "quantity": 25, "unit": "pcs", "color": "green", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F21-01", "message": "bhai 250 linen cream ka rate kya hai", "label": {"item": "linen", "quantity": 250, "unit": null, "color": "cream", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F21-02", "message": "sir 90 georgette navy blue chahiye", "label": {"item": "georgette", "quantity": 90, "unit": null, "color": "navy blue", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F21-03", "message": "denim 600 grey bhej do jaldi", "label": {"item": "denim", "quantity": 600, "unit": null, "color": "grey", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F21-04", "message": "silk 45 maroon ka bhav batao", "label": {"item": "silk", "quantity": 45, "unit": null, "color": "maroon", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F21-05", "message": "cotton 1000 white stock mein hai kya", "label": {"item": "cotton", "quantity": 1000, "unit": null, "color": "white", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F21-06", "message": "khadi 30 beige ka order dena hai bhai", "label": {"item": "khadi", "quantity": 30, "unit": null, "color": "beige", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F21-07", "message": "rayon 175 pink rate bata do boss", "label": {"item": "rayon", "quantity": 175, "unit": null, "color": "pink", "intent": "price_check"}, "source": "synthetic"}
+{"id": "F21-08", "message": "poly cotton 320 yellow dispatch kardo", "label": {"item": "poly cotton", "quantity": 320, "unit": null, "color": "yellow", "intent": "place_order"}, "source": "synthetic"}
+{"id": "F21-09", "message": "linen 80 black available hai?", "label": {"item": "linen", "quantity": 80, "unit": null, "color": "black", "intent": "stock_check"}, "source": "synthetic"}
+{"id": "F21-10", "message": "georgette 500 orange order pakka kar do", "label": {"item": "georgette", "quantity": 500, "unit": null, "color": "orange", "intent": "place_order"}, "source": "synthetic"}

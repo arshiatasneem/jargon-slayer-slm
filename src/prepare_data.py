@@ -36,7 +36,7 @@ for p in sorted(glob.glob(f"{FAM_DIR}/F*.jsonl")):
 
 # sanity checks
 assert len(test) == 20, f"test has {len(test)}, expected 20"
-assert len(train) == 180, f"train has {len(train)}, expected 180"
+assert len(train) == 190, f"train has {len(train)}, expected 190"
 assert sum(t["source"] == "hand" for t in train) == 30, "expected 30 hand-labeled train"
 assert not ({t["message"] for t in test} & {t["message"] for t in train}), "LEAK: identical message"
 

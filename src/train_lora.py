@@ -19,7 +19,7 @@ for p in model.parameters():          # keep trainable LoRA weights in fp32 (T4 
 model.print_trainable_parameters()
 
 rows = [json.loads(l) for l in open("data/train.jsonl", encoding="utf-8") if l.strip()]
-assert len(rows) == 180 and not any(r["id"][:3] in ("F06", "F13") for r in rows), "test data in train!"
+assert len(rows) == 190 and not any(r["id"][:3] in ("F06", "F13") for r in rows), "test data in train!"
 
 def encode(r):
     prompt = tok.apply_chat_template(build_messages(r["message"]), tokenize=False, add_generation_prompt=True)
