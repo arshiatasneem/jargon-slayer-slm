@@ -12,7 +12,7 @@ Turns a noisy Hinglish WhatsApp message from a textile buyer into a fixed JSON r
 | Hardware | Google Colab free tier, NVIDIA T4 (15 GB), Python 3.13 |
 | Repo tags | `v1-heldout-F06` (main experiment), `v2-added-F21` (follow-up) |
 | Report | [`report/evaluation_report.pdf`](report/evaluation_report.pdf) |
-| Loom demo | LOOM_LINK_HERE |
+| Loom demo | https://www.loom.com/share/338a9d316e744f389d4d1a847cdbc8e3 |
 
 ## Results
 
