@@ -91,7 +91,7 @@ data/split_manifest.json        family-to-split mapping
 src/                       prepare_data, train_lora, run_model, score, make_scores, infer
 adapter_v1/, adapter_v2/   LoRA adapters (load on top of the base checkpoint)
 outputs/                   predictions for base, v1, v2, scores.json, logs/
-notebooks/colab_run.ipynb  the Colab T4 notebook I ran
+notebooks/slayer.ipynb  the Colab T4 notebook I ran
 report/evaluation_report.pdf
 ```
 
