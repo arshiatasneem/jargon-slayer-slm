@@ -1,0 +1,32 @@
+FAIL F06-01 | bhai 375 cotton blue bhej do
+  gold: {'item': 'cotton', 'quantity': 375, 'unit': None, 'color': 'blue', 'intent': 'place_order'}
+  got : '{"item": "cotton", "quantity": 375, "unit": "kg", "color": "blue", "intent": "place_order"}'
+FAIL F06-02 | sir 400 rayon magenta ka order dena hai
+  gold: {'item': 'rayon', 'quantity': 400, 'unit': None, 'color': 'magenta', 'intent': 'place_order'}
+  got : '{"item": "rayon", "quantity": 400, "unit": "pcs", "color": "magenta", "intent": "place_order"}'
+FAIL F06-03 | denim 350 black confirm kar do
+  gold: {'item': 'denim', 'quantity': 350, 'unit': None, 'color': 'black', 'intent': 'place_order'}
+  got : '{"item": "denim", "quantity": 350, "unit": "pcs", "color": "black", "intent": "place_order"}'
+FAIL F06-04 | linen 17 maroon chahiye kal tak
+  gold: {'item': 'linen', 'quantity': 17, 'unit': None, 'color': 'maroon', 'intent': 'place_order'}
+  got : '{"item": "linen", "quantity": 17, "unit": "pcs", "color": "maroon", "intent": "place_order"}'
+FAIL F06-05 | khadi 120 white book kardo boss
+  gold: {'item': 'khadi', 'quantity': 120, 'unit': None, 'color': 'white', 'intent': 'place_order'}
+  got : '{"item": "khadi", "quantity": 120, "unit": "book", "color": "white", "intent": "place_order"}'
+FAIL F06-06 | poly cotton 60 beige ka order laga do bhai
+  gold: {'item': 'poly cotton', 'quantity': 60, 'unit': None, 'color': 'beige', 'intent': 'place_order'}
+  got : '{"item": "poly cotton", "quantity": 60, "unit": "pcs", "color": "beige", "intent": "place_order"}'
+FAIL F06-07 | georgette 150 red bhej dena jldi
+  gold: {'item': 'georgette', 'quantity': 150, 'unit': None, 'color': 'red', 'intent': 'place_order'}
+  got : '{"item": "georgette", "quantity": 150, "unit": "pcs", "color": "red", "intent": "place_order"}'
+FAIL F06-08 | silk 55 green order krna h sir
+  gold: {'item': 'silk', 'quantity': 55, 'unit': None, 'color': 'green', 'intent': 'place_order'}
+  got : '{"item": "silk", "quantity": 55, "unit": "pcs", "color": "green", "intent": "place_order"}'
+FAIL F06-09 | cotton 800 grey dispatch kar do
+  gold: {'item': 'cotton', 'quantity': 800, 'unit': None, 'color': 'grey', 'intent': 'place_order'}
+  got : '{"item": "cotton", "quantity": 800, "unit": "pcs", "color": "grey", "intent": "place_order"}'
+FAIL F06-10 | rayon 60 green ka order pakka bhai
+  gold: {'item': 'rayon', 'quantity': 60, 'unit': None, 'color': 'green', 'intent': 'place_order'}
+  got : '{"item": "rayon", "quantity": 60, "unit": "pcs", "color": "green", "intent": "place_order"}'
+
+Exact match: 50.0% (10/20)

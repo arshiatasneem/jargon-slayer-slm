@@ -1,0 +1,20 @@
+{"id": "F06-01", "message": "bhai 375 cotton blue bhej do", "raw_output": "{\"item\": \"cotton\", \"quantity\": 375, \"unit\": \"kg\", \"color\": \"blue\", \"intent\": \"place_order\"}"}
+{"id": "F06-02", "message": "sir 400 rayon magenta ka order dena hai", "raw_output": "{\"item\": \"rayon\", \"quantity\": 400, \"unit\": \"pcs\", \"color\": \"magenta\", \"intent\": \"place_order\"}"}
+{"id": "F06-03", "message": "denim 350 black confirm kar do", "raw_output": "{\"item\": \"denim\", \"quantity\": 350, \"unit\": \"pcs\", \"color\": \"black\", \"intent\": \"place_order\"}"}
+{"id": "F06-04", "message": "linen 17 maroon chahiye kal tak", "raw_output": "{\"item\": \"linen\", \"quantity\": 17, \"unit\": \"pcs\", \"color\": \"maroon\", \"intent\": \"place_order\"}"}
+{"id": "F06-05", "message": "khadi 120 white book kardo boss", "raw_output": "{\"item\": \"khadi\", \"quantity\": 120, \"unit\": \"book\", \"color\": \"white\", \"intent\": \"place_order\"}"}
+{"id": "F06-06", "message": "poly cotton 60 beige ka order laga do bhai", "raw_output": "{\"item\": \"poly cotton\", \"quantity\": 60, \"unit\": \"pcs\", \"color\": \"beige\", \"intent\": \"place_order\"}"}
+{"id": "F06-07", "message": "georgette 150 red bhej dena jldi", "raw_output": "{\"item\": \"georgette\", \"quantity\": 150, \"unit\": \"pcs\", \"color\": \"red\", \"intent\": \"place_order\"}"}
+{"id": "F06-08", "message": "silk 55 green order krna h sir", "raw_output": "{\"item\": \"silk\", \"quantity\": 55, \"unit\": \"pcs\", \"color\": \"green\", \"intent\": \"place_order\"}"}
+{"id": "F06-09", "message": "cotton 800 grey dispatch kar do", "raw_output": "{\"item\": \"cotton\", \"quantity\": 800, \"unit\": \"pcs\", \"color\": \"grey\", \"intent\": \"place_order\"}"}
+{"id": "F06-10", "message": "rayon 60 green ka order pakka bhai", "raw_output": "{\"item\": \"rayon\", \"quantity\": 60, \"unit\": \"pcs\", \"color\": \"green\", \"intent\": \"place_order\"}"}
+{"id": "F13-01", "message": "bhai silk blue 300 mtr rate?", "raw_output": "{\"item\": \"silk\", \"quantity\": 300, \"unit\": \"m\", \"color\": \"blue\", \"intent\": \"price_check\"}"}
+{"id": "F13-02", "message": "rayon 200 kgs beige bhej do", "raw_output": "{\"item\": \"rayon\", \"quantity\": 200, \"unit\": \"kg\", \"color\": \"beige\", \"intent\": \"place_order\"}"}
+{"id": "F13-03", "message": "denim blk 150 mtr ka rate", "raw_output": "{\"item\": \"denim\", \"quantity\": 150, \"unit\": \"m\", \"color\": \"black\", \"intent\": \"price_check\"}"}
+{"id": "F13-04", "message": "georgette pnk 90 pc order krdo", "raw_output": "{\"item\": \"georgette\", \"quantity\": 90, \"unit\": \"pcs\", \"color\": \"pink\", \"intent\": \"place_order\"}"}
+{"id": "F13-05", "message": "khadi wht 5 rl rate kya h", "raw_output": "{\"item\": \"khadi\", \"quantity\": 5, \"unit\": \"roll\", \"color\": \"white\", \"intent\": \"price_check\"}"}
+{"id": "F13-06", "message": "poly cotton 175 mtrs beige bhej do", "raw_output": "{\"item\": \"poly cotton\", \"quantity\": 175, \"unit\": \"m\", \"color\": \"beige\", \"intent\": \"place_order\"}"}
+{"id": "F13-07", "message": "linen 180 mtr maroon rate bta", "raw_output": "{\"item\": \"linen\", \"quantity\": 180, \"unit\": \"m\", \"color\": \"maroon\", \"intent\": \"price_check\"}"}
+{"id": "F13-08", "message": "denim 30 kg yel order dena h", "raw_output": "{\"item\": \"denim\", \"quantity\": 30, \"unit\": \"kg\", \"color\": \"yellow\", \"intent\": \"place_order\"}"}
+{"id": "F13-09", "message": "rayon 20 rl grey ka rate", "raw_output": "{\"item\": \"rayon\", \"quantity\": 20, \"unit\": \"roll\", \"color\": \"grey\", \"intent\": \"price_check\"}"}
+{"id": "F13-10", "message": "nylon 300 pc green bhej do", "raw_output": "{\"item\": \"nylon\", \"quantity\": 300, \"unit\": \"pcs\", \"color\": \"green\", \"intent\": \"place_order\"}"}
