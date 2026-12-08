@@ -1,0 +1,8 @@
+FAIL F13-03 | denim blk 150 mtr ka rate
+  gold: {'item': 'denim', 'quantity': 150, 'unit': 'm', 'color': 'black', 'intent': 'price_check'}
+  got : '{"item": "denim", "quantity": 150, "unit": "m", "color": "blk", "intent": "price_check"}'
+FAIL F13-08 | denim 30 kg yel order dena h
+  gold: {'item': 'denim', 'quantity': 30, 'unit': 'kg', 'color': 'yellow', 'intent': 'place_order'}
+  got : '{"item": "denim", "quantity": 30, "unit": "kg", "color": "yel", "intent": "place_order"}'
+
+Exact match: 90.0% (18/20)
